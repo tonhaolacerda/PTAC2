@@ -1,0 +1,35 @@
+body {
+  font-family: sans-serif;
+  background: #fdfdfd;
+}
+
+.painel {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgb(32, 30, 30);
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+li span {
+  flex: 1;
+}
+
+.feita {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.erro {
+  color: red;
+}
